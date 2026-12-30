@@ -25,10 +25,11 @@ header.textContent = greeting;
 
 var picture = document.getElementById("myPicture");
 const recentPix = [
+  "DSC_2183.jpg",
+  "IMG_4384.jpg",
   "IMG_4087.jpg",
   "IMG_3909.jpg",
   "DSC04284.JPG",
-  "100_0555.jpeg",
   "IMG_3488.jpg",
   "DSC04177.jpg",
   "DSC04134.jpg",
